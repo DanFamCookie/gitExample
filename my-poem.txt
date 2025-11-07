@@ -3,3 +3,5 @@ sunshine
 ants 
 leafs 
 spliiting an Atom 
+adding some more changes to this poem 
+i am watching the thurday night football as welll as learning the git and github commands and i am having fun doing so :)
